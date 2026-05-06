@@ -101,3 +101,30 @@
 .todo-container li button:first-of-type {
   background-color: #4caf50; /* green for complete */
 }
+@media (max-width: 600px) {
+  .todo-container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .todo-container input[type="text"] {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .todo-container button {
+    width: 100%;
+    margin: 8px 0;
+    font-size: 0.9rem;
+  }
+
+  .todo-container li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .todo-container li button {
+    width: 100%;
+    margin: 6px 0 0 0;
+  }
+}
