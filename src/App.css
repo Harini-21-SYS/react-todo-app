@@ -106,8 +106,11 @@
 .todo-container li button:first-of-type {
   background-color: #4caf50; /* green for complete */
 }
+<<<<<<< HEAD
 
 /* 📱 Responsive styles */
+=======
+>>>>>>> 83cd71d13df35d0e2783f35c432f42ad07d260fb
 @media (max-width: 600px) {
   .todo-container {
     width: 90%;
