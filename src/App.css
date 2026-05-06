@@ -1,0 +1,103 @@
+.todo-container {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.todo-container.dark {
+  background: #1e1e1e;
+  color: #f5f5f5;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+}
+
+.todo-container h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.todo-container.dark h2 {
+  color: #f5f5f5; /* white in dark mode */
+}
+/* Input */
+.todo-container input[type="text"] {
+  width: 70%;
+  padding: 12px;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.todo-container.dark input[type="text"] {
+  background: #333;
+  border: 1px solid #555;
+  color: #f5f5f5;
+}
+
+/* Buttons */
+.todo-container button {
+  margin: 5px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+.todo-container button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Add button */
+.todo-container > button {
+  background-color: #4cafef;
+  color: white;
+  font-weight: 500;
+}
+
+/* Task list */
+.todo-container ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.todo-container li {
+  background: #f9f9f9;
+  margin: 10px 0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo-container.dark li {
+  background: #2a2a2a;
+}
+
+/* Completed task */
+.todo-container li.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Action buttons inside tasks */
+.todo-container li button {
+  background-color: #f44336;
+  color: white;
+  margin-left: 8px;
+  font-size: 0.85rem;
+}
+
+.todo-container li button:first-of-type {
+  background-color: #4caf50; /* green for complete */
+}
